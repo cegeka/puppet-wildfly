@@ -25,6 +25,7 @@ define wildfly::instance(
   $newrelic_agent_path = $wildfly::newrelic_agent_path,
   $gc_disabled = $wildfly::gc_disabled,
   $cpu_quota = $wildfly::cpu_quota,
+  Boolean $disable_jdk_serial_filter = false,
   String $umask = $wildfly::umask,
 
 ) {

@@ -5,6 +5,11 @@
 ## Location of JDK
 JAVA_HOME="<%= @java_home %>"
 
+<% if @disable_jdk_serial_filter -%>
+## Disable the default JDK serialization filter for large batch jobs
+DISABLE_JDK_SERIAL_FILTER=true
+
+<% end -%>
 ## Location of WildFly
 JBOSS_HOME="/opt/wildfly<%= @package_version %>"
 
